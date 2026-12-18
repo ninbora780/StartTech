@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* Brand palette */
+  --primary: #2563eb; /* Buttons, links, active navigation */
+  --navy: #0f172a; /* Headings, important text */
+  --surface: #eff6ff; /* Background sections */
+  --accent: #f97316; /* Highlights, badges, CTA accents */
+  --muted: #64748b; /* Paragraphs, secondary text */
+  --border: #e2e8f0; /* Card borders, dividers */
+  /* White (#ffffff) is available as `bg-white` / `bg-background`. */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-navy: var(--navy);
+  --color-surface: var(--surface);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
